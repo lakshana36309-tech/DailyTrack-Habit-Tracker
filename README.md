@@ -18,3 +18,6 @@ The four screen designs are uploaded in this repository.
 
 ## Project Goal
 To create a simple, attractive and user-friendly habit tracking experience.
+
+## Figma Design Link
+[https://www.figma.com/design/LLrCdHZbMx5MBONhFarOSe/Untitled?node-id=0-1&t=Hq6245coWC0x87tV-1](https://www.figma.com/design/LLrCdHZbMx5MBONhFarOSe/Untitled?node-id=0-1\&t=Hq6245coWC0x87tV-1)
